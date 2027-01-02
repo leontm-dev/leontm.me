@@ -21,7 +21,7 @@
     "@fontsource/bungee": "^5.3.0",
     "@fontsource/lobster-two": "^5.3.0",
     "@fontsource/rubik-storm": "^5.3.0",
-    "@hookform/resolvers": "^5.9.1",
+    "@hookform/resolvers": "^7.0.29",
     "@hugeicons/core-free-icons": "^4.5.0",
     "@hugeicons/react": "^1.1.10",
     "@microlink/mql": "^0.19.2",
