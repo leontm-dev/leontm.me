@@ -8,7 +8,7 @@
         "@base-ui/react": "^1.9.0",
         "@fontsource-variable/dancing-script": "^5.3.1",
         "@fontsource-variable/playfair-display": "^5.3.0",
-        "@fontsource-variable/roboto": "^5.3.0",
+        "@fontsource-variable/roboto": "^6.0.0",
         "@fontsource/abril-fatface": "^5.3.0",
         "@fontsource/bangers": "^5.3.1",
         "@fontsource/bebas-neue": "^5.3.0",
@@ -175,7 +175,7 @@
 
     "@fontsource-variable/playfair-display": ["@fontsource-variable/playfair-display@5.3.0", "", {}, "sha512-IHdzTvE8eGIXHteZql7KXoqdc3Gfm+Zs1u4XlSC3MeplkwviT3sx/P6gI0tLwg/xIYLF4ZJYveZ5V+bl9cnDwA=="],
 
-    "@fontsource-variable/roboto": ["@fontsource-variable/roboto@5.3.0", "", {}, "sha512-BoaaZiQf8fgtxv07KXkTwx1bKz/EoqIlTXq2OOKKXINxp6qXWdnlChqV+hSaDANS49yyUASFl3OVBMMDTCIHFA=="],
+    "@fontsource-variable/roboto": ["@fontsource-variable/roboto@6.0.0", "", {}, "sha512-KKscBNuX0itgSTeVntf+K6+3QdMtQxjkug11+aELafK9P4H/+XmuabRoegz4kv2SEPbMKAAiHO599yQfQi8Frg=="],
 
     "@fontsource/abril-fatface": ["@fontsource/abril-fatface@5.3.0", "", {}, "sha512-voKCJEhGGZNdlk+OS3uFRSDV/HWbs6TAy7qKe9wXq96Uzwadfksyk5eyXLa1T5FkEazBgpHRMRSFBKfA3rbKbg=="],
 
